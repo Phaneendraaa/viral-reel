@@ -1,0 +1,54 @@
+:root {
+  /* Color Palette - Premium Dark Theme */
+  --bg-page: #0B0A08;
+  --bg-panel: #161412;
+  --brass: #C69E45;
+  --blush: #221E1A;
+  --forest: #2E4A3D;
+  --text-body: #E2DDD5;
+  --text-muted: #938D82;
+  
+  /* Fallback Fonts */
+  --font-sans-fallback: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif-fallback: 'Fraunces', 'Lora', Georgia, serif;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-body);
+  font-family: var(--font-sans, var(--font-sans-fallback));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* Base Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif, var(--font-serif-fallback));
+  color: var(--brass);
+  font-weight: 500;
+}
+
+/* Default Focus Ring for Accessibility */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+/* Transition Defaults */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
